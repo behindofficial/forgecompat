@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "forgecompat",
+  "version": "${version}",
+  "name": "Forge Compat",
+  "description": "Lets Forge mods for Minecraft 1.20.4 run on Fabric 1.20.4 via Sinytra Connector.",
+  "authors": [
+    "Polyfrost"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "org.polyfrost.forgecompat.ForgeCompat"
+    ]
+  },
+  "jars": [{"file": "META-INF/jars/viafabric-stub.jar"}, {"file": "META-INF/jars/creamykeys-stub.jar"}],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "1.20.4",
+    "connector": "*",
+    "java": ">=17"
+  }
+}
