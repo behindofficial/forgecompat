@@ -1,9 +1,6 @@
-import net.ltgt.gradle.errorprone.errorprone
-
 plugins {
     id("net.fabricmc.fabric-loom-remap") version "1.17-SNAPSHOT"
     id("me.modmuss50.mod-publish-plugin") version "2.2.0"
-    id("net.ltgt.errorprone") version "5.1.1"
     id("com.diffplug.spotless") version "8.11.0"
     checkstyle
 }
@@ -33,7 +30,7 @@ dependencies {
     // Sinytra Connector is a runtime dependency only (declared in fabric.mod.json);
     // this wrapper references none of its classes, so no compile dependency is needed.
     // Log4j ships with Minecraft itself, so no explicit log4j-api dependency is needed.
-    errorprone("com.google.errorprone:error_prone_core:2.51.0")
+    // (Error Prone is not used: its javac plugin needs a JDK 21+ runtime.)
 }
 
 val stubs = file("src/stub").listFiles()!!.map { dir ->
