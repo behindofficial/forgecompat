@@ -32,7 +32,7 @@ dependencies {
     modImplementation("net.fabricmc.fabric-api:fabric-api:0.97.0+1.20.4")
     // Sinytra Connector is a runtime dependency only (declared in fabric.mod.json);
     // this wrapper references none of its classes, so no compile dependency is needed.
-    compileOnly("org.apache.logging.log4j:log4j-api:2.20.1")
+    // Log4j ships with Minecraft itself, so no explicit log4j-api dependency is needed.
     errorprone("com.google.errorprone:error_prone_core:2.51.0")
 }
 
